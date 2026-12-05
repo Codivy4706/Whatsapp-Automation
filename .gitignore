@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.whatsapp_profiles/
+auto.py
+banner.jpeg
+~$*.xlsx
+.env
+*.xlsx
+__init__.py
